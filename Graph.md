@@ -40,3 +40,13 @@
 	 * param **src** - **src** of this **edge**
 	 * param **dest** - **dest** of this **node**
 	 * return **edge** that **removed**
+
+## nodeSize
+* return **amount of the node** in the graph
+
+## edgeSize
+* return **amount of the edge** in the graph
+
+## getMC
+* the mode change every time **when** the **graph changed**.
+	 * return Mode Count
