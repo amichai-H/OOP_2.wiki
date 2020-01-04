@@ -26,3 +26,11 @@ class that take Dgraph object, and save/init to/from a file and do some algorith
 	 * just a simple path going over all nodes in the list.
 	 * param targets
 	 * **return** the path of the way in list of node_data
+
+## init
+* init from file
+	 * param file_name - include path to the file
+
+## save
+ * save to file
+	 * param file_name - the file name that will be save in
