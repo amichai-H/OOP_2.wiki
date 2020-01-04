@@ -13,9 +13,16 @@ class that take Dgraph object, and save/init to/from a file and do some algorith
 	 * **return** Distance of the _src_ to _dest_ in _double_
 
 ## shortestPath
-*returns the the shortest path between _src_ to _dest_ - as an ordered List of nodes:
- * src--> n1-->n2-->...dest
- * see: https://en.wikipedia.org/wiki/Shortest_path_problem
- * param _src_ - start node
- * param _dest_ - end (target) node
- * **return** the path of the way in list of node_data
+* returns the the shortest path between _src_ to _dest_ - as an ordered List of nodes:
+	 * _src_--> n1-->n2-->..._dest_
+	 * see: https://en.wikipedia.org/wiki/Shortest_path_problem
+	 * param _src_ - start node
+	 * param _dest_ - end (target) node
+	 * **return** the path of the way in list of node_data
+
+## TSP
+* computes a relatively **path** which visit each **node** in the _targets List_.
+	 * **Note:** this is **NOT** the classical traveling salesman problem,
+	 * just a simple path going over all nodes in the list.
+	 * param targets
+	 * **return** the path of the way in list of node_data
